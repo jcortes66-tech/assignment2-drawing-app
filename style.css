@@ -1,0 +1,106 @@
+/*set font and spacing for all elements*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Marker Felt, Geneva, Tahoma, sans-serif;
+}
+.header {
+  position: fixed;
+  top:20px;
+  left: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.header h1 {
+  font-size: 30px;
+  color: #302d2d;
+  text-shadow: 2px 2px 4px #00000080;
+}
+.logo {
+  width: 80px;
+  height: 80px;
+}
+
+body {
+  overflow: hidden;
+  background-color: white;
+}
+/*style for the navigation bar and its elements*/
+.nav {
+  width: auto;
+  height: 50px;
+  position: fixed;
+  top: auto;
+  left: 50%;
+  bottom: 1%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: linear-gradient(to right, #c7c7c7, #5a5959);
+  padding: 10px;
+  border-radius: 10px;
+  border: 3px solid white;
+  z-index: 10;
+}
+/*space between elements*/
+.nav div, button, input, output {
+  margin: 5px;
+}
+
+button:hover, .clr:hover {
+  cursor: pointer;
+}
+/*style for the color options in the navigation bar*/
+.clr {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  border: 3px solid white;
+  transition: transform 0.5s;
+}
+
+.clr:hover {
+  transform: scale(1.2);
+}
+/*assign colors to circles*/
+.clr:nth-child(1) { background-color: black; }
+.clr:nth-child(2) { background-color: red; }
+.clr:nth-child(3) { background-color: orange; }
+.clr:nth-child(4) { background-color: blue; }
+.clr:nth-child(5) { background-color: green; }
+.clr:nth-child(6) { background-color: yellow; }
+.clr:nth-child(7) { background-color: purple; }
+.clr:nth-child(8) { background-color: pink; }
+.clr:nth-child(9) { background-color: brown; }
+.clr:nth-child(10) { background-color: gray; }
+
+button {
+  border: none;
+  outline: none;
+  padding: 0.6em 1em;
+  background-color: #333;
+  color: white;
+  border: 3px solid white;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.save {
+  background-color: #113ac3;
+}
+
+input[type="color"] {
+  width: 60px;
+  height: 40px;
+}
+/*brush size input*/
+#ageOutputId {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
